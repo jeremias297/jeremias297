@@ -231,6 +231,8 @@ Aprendizaje continuo en desarrollo de software, herramientas de inteligencia art
 - **GitHub:** [github.com/jeremias297](https://github.com/jeremias297)
 - **Ubicación:** Badajoz, España
 - **Marca tecnológica:** SILVEIRA Technologies
+- Tel: +34 603 925 487
+- jeremias.midi_mia@hotmail.com
 
 ---
 
