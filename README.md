@@ -134,6 +134,12 @@ Aplicación diseñada para la gestión comercial de productos, clientes y pedido
 ### 📚 Control del Fondo Bíblico — Gestión de Inventario y Finanzas
 
 Aplicación web para administrar el fondo bíblico de una organización religiosa.
+ 
+<p align="center">
+  <img src="./assets/fondo-biblico-ventas.png" width="48%" alt="Registro de ventas">
+  <img src="./assets/fondo-biblico-resumen.png" width="48%" alt="Resumen mensual">
+</p>
+
 
 **Principales funcionalidades:**
 
